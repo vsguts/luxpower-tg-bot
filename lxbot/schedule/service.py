@@ -15,7 +15,7 @@ from lxbot.storage.db import Database
 
 log = logging.getLogger(__name__)
 
-DEFAULT_URL = "https://raw.githubusercontent.com/Baskerville42/outage-data-ua/main/data/kyiv-region.json"
+DEFAULT_URL = "https://raw.githubusercontent.com/uapowerguardkit/outage-data-ua/main/data/kyiv-region.json"
 SCHEDULE_KEY = "schedule"
 # The row keeps the name it had while the schedule went out as fixed-time digests; load() migrates it.
 POSTED_KEY = "schedule-digests"
