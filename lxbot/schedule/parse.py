@@ -1,4 +1,4 @@
-"""outage-data-ua document (github.com/Baskerville42/outage-data-ua) -> Schedule for one group."""
+"""outage-data-ua document (github.com/uapowerguardkit/outage-data-ua) -> Schedule for one group."""
 
 import logging
 from collections.abc import Mapping

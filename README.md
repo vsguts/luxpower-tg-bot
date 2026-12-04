@@ -33,7 +33,7 @@ is no trend yet) and in the 30 % / 15 % alerts.
 ## Outage schedule
 
 With `SCHEDULE_GROUP` set (e.g. `3.2`), the bot follows the DTEK KREM planned outage schedule for that
-queue. The source is [outage-data-ua](https://github.com/Baskerville42/outage-data-ua) (MIT), which
+queue. The source is [outage-data-ua](https://github.com/uapowerguardkit/outage-data-ua) (MIT), which
 scrapes DTEK every ~5 minutes; it is polled at the same pace. There are no fixed-time messages.
 
 - When a day's schedule appears or changes, one message lists every known day from today on and says what
